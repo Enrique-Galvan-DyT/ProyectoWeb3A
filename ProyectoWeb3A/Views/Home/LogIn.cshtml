@@ -1,0 +1,26 @@
+﻿
+@{
+    ViewBag.Title = "LogIn";
+}
+
+<h2>Bienvenido, @ViewBag.Message @(ViewBag.Count + 10)</h2>
+
+<div class="card m-3 border-dark col-11 col-sm-8 col-md-6 col-lg-4 col-xl-4 mx-auto">
+    <div class="card-body">
+        <form action="/Home/LogIn" method="post">
+            
+            <div class="mb-3">
+                <label for="email" class="form-label">Correo:</label>
+                <input type="email" class="form-control" id="email" name="Email">
+            </div>
+            <div class="mb-3">
+                <label for="password" class="form-label">Contraseña:</label>
+                <input type="password" class="form-control" id="password" name="Password">
+            </div>
+            <small class="text-danger">@ViewBag.Reponse</small>
+            <div class="col-auto d-flex">
+                <button type="submit" class="btn btn-primary mb-3 mx-auto">Iniciar sesión</button>
+            </div>
+        </form>
+    </div>
+</div>

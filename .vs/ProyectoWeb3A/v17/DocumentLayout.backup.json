@@ -1,0 +1,249 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4F3571CC-076C-4952-9240-7FD820F0EB7E}|ProyectoWeb3A\\ProyectoWeb3A.csproj|c:\\users\\enrique\\source\\repos\\proyectoweb3a\\proyectoweb3a\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F3571CC-076C-4952-9240-7FD820F0EB7E}|ProyectoWeb3A\\ProyectoWeb3A.csproj|solutionrelative:proyectoweb3a\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F3571CC-076C-4952-9240-7FD820F0EB7E}|ProyectoWeb3A\\ProyectoWeb3A.csproj|c:\\users\\enrique\\source\\repos\\proyectoweb3a\\proyectoweb3a\\views\\users\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4F3571CC-076C-4952-9240-7FD820F0EB7E}|ProyectoWeb3A\\ProyectoWeb3A.csproj|solutionrelative:proyectoweb3a\\views\\users\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F3571CC-076C-4952-9240-7FD820F0EB7E}|ProyectoWeb3A\\ProyectoWeb3A.csproj|C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\proyectoweb3a\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F3571CC-076C-4952-9240-7FD820F0EB7E}|ProyectoWeb3A\\ProyectoWeb3A.csproj|solutionrelative:proyectoweb3a\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F3571CC-076C-4952-9240-7FD820F0EB7E}|ProyectoWeb3A\\ProyectoWeb3A.csproj|C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\proyectoweb3a\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F3571CC-076C-4952-9240-7FD820F0EB7E}|ProyectoWeb3A\\ProyectoWeb3A.csproj|solutionrelative:proyectoweb3a\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F3571CC-076C-4952-9240-7FD820F0EB7E}|ProyectoWeb3A\\ProyectoWeb3A.csproj|c:\\users\\enrique\\source\\repos\\proyectoweb3a\\proyectoweb3a\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4F3571CC-076C-4952-9240-7FD820F0EB7E}|ProyectoWeb3A\\ProyectoWeb3A.csproj|solutionrelative:proyectoweb3a\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F3571CC-076C-4952-9240-7FD820F0EB7E}|ProyectoWeb3A\\ProyectoWeb3A.csproj|C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\proyectoweb3a\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4F3571CC-076C-4952-9240-7FD820F0EB7E}|ProyectoWeb3A\\ProyectoWeb3A.csproj|solutionrelative:proyectoweb3a\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F3571CC-076C-4952-9240-7FD820F0EB7E}|ProyectoWeb3A\\ProyectoWeb3A.csproj|C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\proyectoweb3a\\views\\home\\listusers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4F3571CC-076C-4952-9240-7FD820F0EB7E}|ProyectoWeb3A\\ProyectoWeb3A.csproj|solutionrelative:proyectoweb3a\\views\\home\\listusers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F3571CC-076C-4952-9240-7FD820F0EB7E}|ProyectoWeb3A\\ProyectoWeb3A.csproj|C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\proyectoweb3a\\views\\home\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4F3571CC-076C-4952-9240-7FD820F0EB7E}|ProyectoWeb3A\\ProyectoWeb3A.csproj|solutionrelative:proyectoweb3a\\views\\home\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F3571CC-076C-4952-9240-7FD820F0EB7E}|ProyectoWeb3A\\ProyectoWeb3A.csproj|C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\proyectoweb3a\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4F3571CC-076C-4952-9240-7FD820F0EB7E}|ProyectoWeb3A\\ProyectoWeb3A.csproj|solutionrelative:proyectoweb3a\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F3571CC-076C-4952-9240-7FD820F0EB7E}|ProyectoWeb3A\\ProyectoWeb3A.csproj|C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\proyectoweb3a\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4F3571CC-076C-4952-9240-7FD820F0EB7E}|ProyectoWeb3A\\ProyectoWeb3A.csproj|solutionrelative:proyectoweb3a\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F3571CC-076C-4952-9240-7FD820F0EB7E}|ProyectoWeb3A\\ProyectoWeb3A.csproj|C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\proyectoweb3a\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4F3571CC-076C-4952-9240-7FD820F0EB7E}|ProyectoWeb3A\\ProyectoWeb3A.csproj|solutionrelative:proyectoweb3a\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F3571CC-076C-4952-9240-7FD820F0EB7E}|ProyectoWeb3A\\ProyectoWeb3A.csproj|C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\proyectoweb3a\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4F3571CC-076C-4952-9240-7FD820F0EB7E}|ProyectoWeb3A\\ProyectoWeb3A.csproj|solutionrelative:proyectoweb3a\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F3571CC-076C-4952-9240-7FD820F0EB7E}|ProyectoWeb3A\\ProyectoWeb3A.csproj|C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\proyectoweb3a\\models\\db_model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F3571CC-076C-4952-9240-7FD820F0EB7E}|ProyectoWeb3A\\ProyectoWeb3A.csproj|solutionrelative:proyectoweb3a\\models\\db_model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F3571CC-076C-4952-9240-7FD820F0EB7E}|ProyectoWeb3A\\ProyectoWeb3A.csproj|C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\proyectoweb3a\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4F3571CC-076C-4952-9240-7FD820F0EB7E}|ProyectoWeb3A\\ProyectoWeb3A.csproj|solutionrelative:proyectoweb3a\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\ProyectoWeb3A\\Views\\Users\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ProyectoWeb3A\\Views\\Users\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\ProyectoWeb3A\\Views\\Users\\Edit.cshtml",
+              "RelativeToolTip": "ProyectoWeb3A\\Views\\Users\\Edit.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-16T13:47:12.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\ProyectoWeb3A\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "ProyectoWeb3A\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\ProyectoWeb3A\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "ProyectoWeb3A\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T13:43:12.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\ProyectoWeb3A\\Views\\Home\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ProyectoWeb3A\\Views\\Home\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\ProyectoWeb3A\\Views\\Home\\Edit.cshtml",
+              "RelativeToolTip": "ProyectoWeb3A\\Views\\Home\\Edit.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAwDYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-08T15:57:52.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ListUsers.cshtml",
+              "DocumentMoniker": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\ProyectoWeb3A\\Views\\Home\\ListUsers.cshtml",
+              "RelativeDocumentMoniker": "ProyectoWeb3A\\Views\\Home\\ListUsers.cshtml",
+              "ToolTip": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\ProyectoWeb3A\\Views\\Home\\ListUsers.cshtml",
+              "RelativeToolTip": "ProyectoWeb3A\\Views\\Home\\ListUsers.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-03T18:53:01.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\ProyectoWeb3A\\Views\\Home\\Register.cshtml",
+              "RelativeDocumentMoniker": "ProyectoWeb3A\\Views\\Home\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\ProyectoWeb3A\\Views\\Home\\Register.cshtml",
+              "RelativeToolTip": "ProyectoWeb3A\\Views\\Home\\Register.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-01T15:54:35.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\ProyectoWeb3A\\Models\\User.cs",
+              "RelativeDocumentMoniker": "ProyectoWeb3A\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\ProyectoWeb3A\\Models\\User.cs",
+              "RelativeToolTip": "ProyectoWeb3A\\Models\\User.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T18:40:36.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "db_model.cs",
+              "DocumentMoniker": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\ProyectoWeb3A\\Models\\db_model.cs",
+              "RelativeDocumentMoniker": "ProyectoWeb3A\\Models\\db_model.cs",
+              "ToolTip": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\ProyectoWeb3A\\Models\\db_model.cs",
+              "RelativeToolTip": "ProyectoWeb3A\\Models\\db_model.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T18:40:07.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LogIn.cshtml",
+              "DocumentMoniker": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\ProyectoWeb3A\\Views\\Home\\LogIn.cshtml",
+              "RelativeDocumentMoniker": "ProyectoWeb3A\\Views\\Home\\LogIn.cshtml",
+              "ToolTip": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\ProyectoWeb3A\\Views\\Home\\LogIn.cshtml",
+              "RelativeToolTip": "ProyectoWeb3A\\Views\\Home\\LogIn.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-12T18:13:51.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\ProyectoWeb3A\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "ProyectoWeb3A\\Views\\Home\\About.cshtml",
+              "ToolTip": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\ProyectoWeb3A\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "ProyectoWeb3A\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-12T18:08:32.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\ProyectoWeb3A\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ProyectoWeb3A\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\ProyectoWeb3A\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ProyectoWeb3A\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-12T18:04:12.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\ProyectoWeb3A\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ProyectoWeb3A\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\ProyectoWeb3A\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ProyectoWeb3A\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAswA0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T17:59:03.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\ProyectoWeb3A\\Views\\Home\\Create.cshtml",
+              "RelativeDocumentMoniker": "ProyectoWeb3A\\Views\\Home\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\ProyectoWeb3A\\Views\\Home\\Create.cshtml",
+              "RelativeToolTip": "ProyectoWeb3A\\Views\\Home\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwAoAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-06T18:26:32.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\ProyectoWeb3A\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProyectoWeb3A\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\ProyectoWeb3A\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ProyectoWeb3A\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-03T18:11:43.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\ProyectoWeb3A\\Views\\Home\\Details.cshtml",
+              "RelativeDocumentMoniker": "ProyectoWeb3A\\Views\\Home\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Enrique\\source\\repos\\ProyectoWeb3A\\ProyectoWeb3A\\Views\\Home\\Details.cshtml",
+              "RelativeToolTip": "ProyectoWeb3A\\Views\\Home\\Details.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-07-06T18:19:36.398Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
